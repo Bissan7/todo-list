@@ -2,7 +2,7 @@
 
 A simple, responsive to-do list built with plain HTML, CSS, and JavaScript. Tasks are saved in the browser, so they are still there after you close or refresh the page.
 
-**Live demo:** 
+**Live demo:** https://bissan7.github.io/todo-list/
 
 
 
